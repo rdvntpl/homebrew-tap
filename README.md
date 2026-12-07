@@ -8,7 +8,9 @@ Deep clean and maintenance for your Mac, without the guesswork. Free, private (n
 no analytics), signed with Developer ID and notarized by Apple.
 
 ```sh
-brew install --cask rdvntpl/tap/tidymac
+brew tap rdvntpl/tap
+brew trust rdvntpl/tap        # Homebrew 7+ asks you to trust third-party taps once
+brew install --cask tidymac
 ```
 
 - Smart Scan of caches, logs and leftovers; developer cleanup (Xcode, npm, Homebrew, Gradle, Cargo…)
